@@ -1,7 +1,6 @@
 {
   "name": "電子聯絡簿",
   "short_name": "聯絡簿",
-  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#ecfdf5",
